@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "메이트 테니스클럽",
+  "short_name": "MATE TENNIS",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101813",
+  "theme_color": "#101813",
+  "icons": [
+    {
+      "src": "./mate-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./mate-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
